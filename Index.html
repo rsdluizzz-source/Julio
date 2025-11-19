@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Julio — Conteúdo prático de marketing digital. Aprenda a vender todos os dias mesmo começando do zero." />
+
+  <title>Julio — Marketing Digital Prático</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .gradient-hero {
+      background: linear-gradient(120deg,#0f172a 0%,#0ea5a1 55%,#7c3aed 100%);
+    }
+    .whatsapp-btn {
+      background: #25D366;
+    }
+    .whatsapp-btn:hover {
+      background: #1ebe5d;
+    }
+  </style>
+</head>
+
+<body class="antialiased text-slate-800 bg-slate-50">
+
+  <!-- NAV -->
+  <nav class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between relative">
+    <a href="#" class="flex items-center gap-3">
+      <div class="w-10 h-10 bg-gradient-to-br from-teal-400 to-violet-600 rounded-lg flex items-center justify-center text-white font-bold">J</div>
+      <span class="font-semibold">Julio — Marketing</span>
+    </a>
+
+    <div id="desktopNav" class="hidden md:flex items-center gap-6">
+      <a href="#cursos" class="hover:underline">Cursos</a>
+      <a href="#sobre" class="hover:underline">Sobre</a>
+      <a href="#contato" class="text-sm px-4 py-2 bg-green-500 text-white rounded-lg shadow hover:brightness-95">WhatsApp</a>
+    </div>
+
+    <button id="mobileMenuBtn" class="md:hidden p-2 rounded-md" aria-label="Abrir menu">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"/>
+      </svg>
+    </button>
+
+    <!-- MENU MOBILE -->
+    <div id="mobileMenu" class="absolute top-full left-0 w-full bg-white shadow-lg p-6 hidden flex-col gap-4 md:hidden">
+      <a href="#cursos" class="hover:underline">Cursos</a>
+      <a href="#sobre" class="hover:underline">Sobre</a>
+      <a href="#contato" class="px-4 py-2 bg-green-500 text-white rounded-lg shadow text-center">WhatsApp</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="gradient-hero text-white py-16">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+      <div>
+        <h1 class="text-3xl md:text-4xl font-extrabold leading-tight">
+          Aprenda Marketing Digital de forma prática e comece a vender ainda hoje
+        </h1>
+
+        <p class="mt-4 text-slate-100/85 max-w-xl">
+          Método direto ao ponto: aprenda a criar conteúdo, rodar anúncios e vender todos os dias — mesmo começando do zero.
+        </p>
+
+        <!-- BOTÃO WHATSAPP -->
+        <a href="https://w.app/w5szi4" target="_blank"
+          class="mt-6 inline-block px-6 py-3 whatsapp-btn text-white rounded-md font-semibold shadow hover:scale-105 transition">
+          Falar no WhatsApp 📲
+        </a>
+
+        <p class="mt-4 text-sm text-slate-100/80">
+          ✅ Conteúdo atualizado • Suporte direto • Estratégias testadas
+        </p>
+
+        <div class="mt-6 flex items-center gap-4">
+          <a href="#depoimentos" class="text-sm underline">Ver depoimentos</a>
+          <a href="#cursos" class="text-sm underline">Ir para cursos</a>
+        </div>
+      </div>
+
+      <div class="bg-white/10 p-6 rounded-2xl shadow-inner">
+        <ul class="grid gap-4">
+          <li class="bg-white/10 p-4 rounded-lg">
+            <strong>Conteúdo direto</strong>
+            <p class="text-sm mt-1">Aprenda rápido e aplique no mesmo dia.</p>
+          </li>
+          <li class="bg-white/10 p-4 rounded-lg">
+            <strong>Aulas atualizadas</strong>
+            <p class="text-sm mt-1">Sempre acompanhando mudanças das plataformas.</p>
+          </li>
+          <li class="bg-white/10 p-4 rounded-lg">
+            <strong>Suporte real</strong>
+            <p class="text-sm mt-1">Tire dúvidas direto comigo pelo WhatsApp.</p>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="max-w-6xl mx-auto px-6 py-12 space-y-14">
+
+    <!-- CURSOS -->
+    <section id="cursos">
+      <h2 class="text-2xl font-bold">Cursos em destaque</h2>
+
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+
+        <article class="p-6 bg-white rounded-lg shadow">
+          <h3 class="font-semibold">Marketing para Iniciantes</h3>
+          <p class="mt-2 text-sm text-slate-600">Aprenda a criar conteúdo, atrair clientes e fazer suas primeiras vendas.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <span class="text-sm font-medium">R$ 197</span>
+            <a href="https://w.app/w5szi4"
+               class="text-sm underline text-green-600 font-semibold">WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="p-6 bg-white rounded-lg shadow">
+          <h3 class="font-semibold">Tráfego Pago</h3>
+          <p class="mt-2 text-sm text-slate-600">Anúncios na prática para gerar vendas constantes.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <span class="text-sm font-medium">R$ 497</span>
+            <a href="https://w.app/w5szi4"
+               class="text-sm underline text-green-600 font-semibold">WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="p-6 bg-white rounded-lg shadow">
+          <h3 class="font-semibold">Vendas por Direct</h3>
+          <p class="mt-2 text-sm text-slate-600">Scripts prontos para vender no Instagram.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <span class="text-sm font-medium">R$ 297</span>
+            <a href="https://w.app/w5szi4"
+               class="text-sm underline text-green-600 font-semibold">WhatsApp</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-2xl font-bold">Sobre o Julio</h2>
+        <p class="mt-4 text-slate-600">Professor e especialista em marketing digital focado em estratégias simples e aplicáveis.</p>
+
+        <ul class="mt-4 space-y-2 text-sm text-slate-600">
+          <li>📚 Aulas atualizadas sempre que as plataformas mudam</li>
+          <li>🎯 Métodos testados e aplicados diariamente</li>
+          <li>💬 Suporte real via WhatsApp</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-semibold">O que você recebe</h3>
+        <ul class="mt-3 text-sm space-y-2 text-slate-600">
+          <li>✔️ Planos de aula completos</li>
+          <li>✔️ Templates e checklists</li>
+          <li>✔️ Estruturas prontas para usar</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos">
+      <h2 class="text-2xl font-bold">Depoimentos</h2>
+
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <blockquote class="p-5 bg-white rounded-lg shadow">
+          <p class="text-slate-600">"Passei de nunca vender nada para R$4.500/mês aplicando o método."</p>
+          <footer class="mt-3 text-sm text-slate-500">— Ana</footer>
+        </blockquote>
+
+        <blockquote class="p-5 bg-white rounded-lg shadow">
+          <p class="text-slate-600">"Didática direta. No primeiro dia já fiz minhas primeiras vendas."</p>
+          <footer class="mt-3 text-sm text-slate-500">— Pedro</footer>
+        </blockquote>
+
+        <blockquote class="p-5 bg-white rounded-lg shadow">
+          <p class="text-slate-600">"Os templates mudaram meu jogo no Instagram."</p>
+          <footer class="mt-3 text-sm text-slate-500">— Carla</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="bg-violet-700 text-white rounded-2xl p-8">
+      <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-6 items-center">
+        <div>
+          <h2 class="text-2xl font-bold">Quer começar hoje?</h2>
+          <p class="mt-3">Clique abaixo e fale comigo diretamente no WhatsApp.</p>
+        </div>
+
+        <div class="grid gap-3">
+          <a href="https://w.app/w5szi4" target="_blank"
+            class="px-4 py-3 bg-green-500 text-white rounded-md font-semibold text-center shadow hover:scale-105 transition">
+            Falar no WhatsApp 📲
+          </a>
+
+          <a href="https://instagram.com" target="_blank"
+            class="px-4 py-3 border border-white rounded-md text-center">
+            Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="max-w-6xl mx-auto px-6 py-8 text-sm text-slate-500">
+    <div class="flex flex-col md:flex-row md:justify-between gap-4">
+      <p>© <span id="year"></span> Julio — Marketing Digital.</p>
+      <nav class="flex gap-4">
+        <a href="#" class="hover:underline">Termos</a>
+        <a href="#" class="hover:underline">Privacidade</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://w.app/w5szi4" target="_blank"
+     class="fixed bottom-5 right-5 bg-green-500 text-white w-14 h-14 rounded-full shadow-xl flex items-center justify-center text-3xl z-50 animate-bounce hover:scale-110 transition">
+    📱
+  </a>
+
+  <!-- SCRIPTS -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const mobileBtn = document.getElementById("mobileMenuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    mobileBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+</html>
